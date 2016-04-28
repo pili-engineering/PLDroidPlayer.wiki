@@ -7,6 +7,8 @@
   - 5.1 [开发环境](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#environment)
   - 5.2 [SDK 集成](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#sdk-integration)
   - 5.3 [使用 PLVideoView 或者 PLVideoTetureView 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#using-PLXXXView)
+  - 5.4 [使用 PLMediaPlayer 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-快速开始#using-PLMediaPlayer)
+  - 5.5 [使用 VideoView 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-快速开始#using-VideView)
 - 6 [高级功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD)
   - 6.1 [播放参数配置](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Play-avOptions)
   - 6.2 [播放状态回调](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Play-callback)
