@@ -15,5 +15,5 @@
   - 6.3 [连接状态处理](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-高级功能#Connection-status)
   - 6.4 [播放器声音调节](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-高级功能#Set-Volumn)
   - 6.5 [混淆](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-高级功能#Proguard)
-- 7 [历史纪录](https://github.com/pili-engineering/PLDroidPlayer/wiki/7-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95#History)
+- 7 [历史记录](https://github.com/pili-engineering/PLDroidPlayer/wiki/7-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95#History)
 - 8 [反馈及意见](https://github.com/pili-engineering/PLDroidPlayer/wiki/8-%E5%8F%8D%E9%A6%88%E5%8F%8A%E6%84%8F%E8%A7%81)
