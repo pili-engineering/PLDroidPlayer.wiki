@@ -5,7 +5,7 @@
 - 3 [开发准备](#PreCondition)
   - 3.1 [设备以及系统要求](#SDK-min-requirement)
   - 3.2 [混淆](#Proguard)
-- 4 [快速开始](#Quick-start)
+- 4 [快速开始](#QuickStart)
   - 4.1 [开发环境](https://github.com/pili-engineering/PLDroidPlayer/wiki/4-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#environment)
   - 4.2 [SDK 集成](https://github.com/pili-engineering/PLDroidPlayer/wiki/4-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#sdk-integration)
   - 4.3 [使用 PLVideoView 或者 PLVideoTetureView 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/4-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#using-PLXXXView)
