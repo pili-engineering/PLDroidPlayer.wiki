@@ -2,7 +2,7 @@
 
 PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可高度定制化和二次开发，为 Android 开发者提供了简单、快捷的接口，帮助开发者在 Android 平台上快速开发播放器应用。
 
-### 1.1 <a id="Fuctions"></a>功能特性及版本号
+### 1.1 <a name="Fuctions"></a>功能特性及版本号
 
 | 功能特性/接口            | 描述                                       | 版本        |
 | ------------------ | ---------------------------------------- | --------- |
@@ -25,7 +25,7 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 | 支持 ARMv7a 芯片体系架构   | 无                                        | v1.0.0(+) |
 | VideoView          | 基于 SurfaceView 的播放控件（注：从 v1.2.0 开始被标记为 Deprecated，并使用 PLVideoView 代替） | v1.0.0(+) |
 
-### 1.2 <a id="Features"></a>特性
+### 1.2 <a name="Features"></a>特性
 	
 - [x] Android Min API 9
 - [x] 支持 RTMP 和 HLS 协议的直播流媒体播放
