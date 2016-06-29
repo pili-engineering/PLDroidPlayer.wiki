@@ -1,5 +1,5 @@
 - 1 [概述](https://github.com/pili-engineering/PLDroidPlayer/wiki#Overview)
-  - 1.1 [功能特性及版本号](https://github.com/pili-engineering/PLDroidPlayer/wiki#Fuctions)
+  - 1.1 [功能及版本号](https://github.com/pili-engineering/PLDroidPlayer/wiki#Fuctions)
   - 1.2 [特性](https://github.com/pili-engineering/PLDroidPlayer/wiki#Features)
 - 2 [阅读对象](https://github.com/pili-engineering/PLDroidPlayer/wiki#Audience)
 - 3 [开发准备](https://github.com/pili-engineering/PLDroidPlayer/wiki/3.-开发准备#PreCondition)
