@@ -11,7 +11,7 @@
   - 4.3 [使用 PLVideoView 或者 PLVideoTetureView 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/4-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#using-PLXXXView)
   - 4.4 [使用 PLMediaPlayer 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/4-快速开始#using-PLMediaPlayer)
   - 4.5 [使用 VideoView 实现媒体播放功能](https://github.com/pili-engineering/PLDroidPlayer/wiki/4-快速开始#using-VideView)
-- 5 [功能使用](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD)
+- 5 [功能使用](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-功能使用)
   - 5.1 [播放参数配置](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Play-avOptions)
   - 5.2 [播放状态回调](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD#Play-callback)
   - 5.3 [连接状态处理](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-高级功能#Connection-status)
