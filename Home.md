@@ -68,7 +68,7 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 ##3.2 前置条件
 
 - 已注册七牛帐号
-- 通过 pili@qiniu.com 申请并已开通直播权限（portal 地址）
+- 通过[官网](https://portal.qiniu.com)申请并已开通直播权限
 
 <a name="3.3"></a>
 ##3.3 混淆
