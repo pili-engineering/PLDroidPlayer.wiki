@@ -74,7 +74,7 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 -keep class tv.danmaku.ijk.media.player.** {*;}
 ```
 
-### 3.3 <a name="Upgrade-notice"></a>版本升级须知
+##3.3 <a name="Upgrade-notice"></a>版本升级须知
 
 #### v1.3.1
 从 [v1.3.1](https://github.com/pili-engineering/PLDroidPlayer/releases/tag/v1.3.1) 开始，有如下重大更新：
