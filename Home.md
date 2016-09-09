@@ -65,17 +65,44 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 - 系统要求：Android 2.3 (API 9) 及其以上
 
 <a name="3.2"></a>
-##3.2 前置条件
-
-- 已注册七牛帐号
-- 通过[官网](https://portal.qiniu.com)申请并已开通直播权限
-
-<a name="3.3"></a>
-##3.3 混淆
+##3.2 混淆
 
 为了保证正常使用 SDK ，请在 proguard-rules.pro 文件中添加以下代码：
 
 ``` java
 -keep class com.pili.pldroid.player.** { *; }
 -keep class tv.danmaku.ijk.media.player.** {*;}
+```
+
+### 3.3 <a name="Upgrade-notice"></a>版本升级须知
+
+#### v1.3.1
+从 [v1.3.1](https://github.com/pili-engineering/PLDroidPlayer/releases/tag/v1.3.1) 开始，有如下重大更新：
+
+- 更新了 `PLMediaPlayer` 的构造函数
+  如果直接使用 `PLMediaPlayer` 进行播放的话，需要多添加一个 `Context` 参数  
+```
+public PLMediaPlayer(Context context);
+public PLMediaPlayer(Context context, AVOptions options);
+```
+- 需要在项目的 build.gradle 中加入如下语句：
+```
+dependencies {
+    compile 'com.qiniu.pili:pili-android-qos:0.8.+'
+}
+```
+#### v1.3.0
+
+从 [v1.3.0](https://github.com/pili-engineering/PLDroidPlayer/releases/tag/v1.3.0) 开始，有如下重大更新：
+
+- 新增 PLNetworkManager 类，提供 DNS 缓存管理服务
+
+  如果需要使用 SDK 提供的 DNS 缓存管理服务，则需要在项目中加入如下配置：
+```
+// 添加 happydns 的依赖
+dependencies {
+    compile 'com.qiniu:happy-dns:0.2.+'
+}
+// 添加网络状态监测的权限
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 ```
