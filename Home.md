@@ -80,17 +80,17 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 #### v1.3.1
 从 [v1.3.1](https://github.com/pili-engineering/PLDroidPlayer/releases/tag/v1.3.1) 开始，有如下重大更新：
 
-- 更新了 `PLMediaPlayer` 的构造函数
-  如果直接使用 `PLMediaPlayer` 进行播放的话，需要多添加一个 `Context` 参数  
-```
-public PLMediaPlayer(Context context);
-public PLMediaPlayer(Context context, AVOptions options);
-```
 - 需要在项目的 build.gradle 中加入如下语句：
 ```
 dependencies {
     compile 'com.qiniu.pili:pili-android-qos:0.8.+'
 }
+```
+- 更新了 `PLMediaPlayer` 的构造函数
+  如果直接使用 `PLMediaPlayer` 进行播放的话，需要多添加一个 `Context` 参数  
+```
+public PLMediaPlayer(Context context);
+public PLMediaPlayer(Context context, AVOptions options);
 ```
 #### v1.3.0
 
