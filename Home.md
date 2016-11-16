@@ -77,44 +77,6 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 <a name="3.3"></a>
 ##3.3 版本升级须知
 
-#### v1.4.0
-从 [v1.4.0](https://github.com/pili-engineering/PLDroidPlayer/releases/tag/v1.4.0) 开始，有如下重大更新：
-
-- 新增设置封面功能
-
-```
-    /**
-     * Sets the cover view
-     * The view will be shown when the player is preparing
-     *
-     * @param coverView the cover view.
-     */
-    public void setCoverView(View coverView);
-```
-
-- 新增获取当前播放状态接口
-
-```
-    /**
-     * Get the current play state
-     * @return play state
-     */
-    public PlayerState getPlayerState();
-
-    public enum PlayerState {
-        IDLE,
-        PREPARING,
-        PREPARED,
-        PLAYING,
-        BUFFERING,
-        PAUSED,
-        COMPLETED,
-        ERROR
-    }
-```
-
-- 升级 ijk 版本 0.7.4
-
 #### v1.3.1
 从 [v1.3.1](https://github.com/pili-engineering/PLDroidPlayer/releases/tag/v1.3.1) 开始，有如下重大更新：
 
