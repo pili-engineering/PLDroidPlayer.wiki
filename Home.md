@@ -46,6 +46,7 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 - 支持首屏秒开
 - 支持直播累积延时优化
 - 支持带 IP 地址的播放 URL
+- 支持视频封面
 - 可高度定制化的 `MediaController`
 - 支持 ARM, ARMv7a, ARM64v8a, X86 主流芯片体系架构
 
