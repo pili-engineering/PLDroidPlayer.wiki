@@ -20,6 +20,7 @@
     - 5.6 [设置播放封面](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.6)
     - 5.7 [获取播放器当前状态](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.7)
     - 5.8 [获取 METADATA 信息](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.8)
+    - 5.9 [获取实时统计信息](https://github.com/pili-engineering/PLDroidPlayer/wiki/5-%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8#5.9)
 - 6 [知识补充与建议](https://github.com/pili-engineering/PLDroidPlayer/wiki/6-%E7%9F%A5%E8%AF%86%E7%9A%84%E8%A1%A5%E5%85%85%E4%B8%8E%E5%BB%BA%E8%AE%AE#6)
 - 7 [API 查询](https://github.com/pili-engineering/PLDroidPlayer/wiki/7-API%E6%9F%A5%E8%AF%A2#7)
 - 8 [历史记录](https://github.com/pili-engineering/PLDroidPlayer/wiki/8-%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95#8)
